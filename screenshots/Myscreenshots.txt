@@ -1,0 +1,4 @@
+Place your real screenshot PNG files in this folder:
+01-key-discovery.png
+02-challenge-decryption.png
+03-practice-test.png
